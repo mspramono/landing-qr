@@ -13,7 +13,7 @@
   <!-- Preview saat link dibagikan di WhatsApp -->
   <meta property="og:title" content="PIAGAM Penghargaan" />
   <meta property="og:description" content="Piagam Penghargaan" />
-  <meta property="og:image" content="./piagam/1.jpg" />
+  <meta property="og:image" content="./piagam/1.AIRA SHAZIA FEBRIANTO.png" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:type" content="website" />
 
@@ -218,7 +218,7 @@
 
     <div class="actions">
       <!-- Tombol Save / Download Gambar -->
-      <a class="icon-btn" id="downloadBtn" href="./piagam/1.jpg" download="1.jpg" title="Simpan / Download Gambar" aria-label="Simpan Gambar">
+      <a class="icon-btn" id="downloadBtn" href="./piagam/1.AIRA SHAZIA FEBRIANTO.png" download="1.AIRA SHAZIA FEBRIANTO.png" title="Simpan / Download Gambar" aria-label="Simpan Gambar">
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
     <polyline points="17 21 17 13 7 13 7 21"></polyline>
@@ -240,7 +240,7 @@
 
   <main class="viewer-stage" id="viewerStage">
     <div class="piagam-frame">
-      <img id="piagamImg" src="./piagam/1.jpg" alt="Piagam Penghargaan" />
+      <img id="piagamImg" src="./piagam/1.AIRA SHAZIA FEBRIANTO.png" alt="Piagam Penghargaan" />
     </div>
   </main>
 
@@ -258,8 +258,8 @@
 
    window.addEventListener("DOMContentLoaded", () => {
   const params = new URLSearchParams(window.location.search);
-  const rawImg = (params.get("img") || "1.jpg").replace(/^(\.\.[/\\])+/, "").replace(/^[/\\]+/, "").trim();
-  const namaFile = rawImg || "1.jpg";
+  const rawImg = (params.get("img") || "1.AIRA SHAZIA FEBRIANTO.png").replace(/^(\.\.[/\\])+/, "").replace(/^[/\\]+/, "").trim();
+  const namaFile = rawImg || "1.AIRA SHAZIA FEBRIANTO.png";
   const pathGambar = `./piagam/${namaFile}`;
 
 
@@ -279,7 +279,7 @@
 
     downloadBtn.addEventListener("click", async function (e) {
       const targetUrl = this.href;
-      const targetFileName = this.getAttribute("download") || "1.jpg";
+      const targetFileName = this.getAttribute("download") || "1.AIRA SHAZIA FEBRIANTO.png";
 
 
       if (window.location.protocol.startsWith("http")) {
